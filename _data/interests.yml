@@ -1,5 +1,7 @@
+- {es: "Filosofía.", en: "Philosophy."}
+- {es: "Tecnología.", en: "Technology."}
+- {es: "Procesos de negocios: entenderlos primero, automatizarlos después.", en: "Business processes: understand them first, automate them later."}
 - {es: "Software libre, para usarlo y para contribuir.", en: "Free software, both using it and contributing to it."}
 - {es: "Máquinas virtuales, contenedores y emulación.", en: "Virtual machines, containers and emulation."}
 - {es: "Servicios en servidor propio, con los datos en casa.", en: "Self-hosted services, with the data kept at home."}
 - {es: "Computación retro y herramientas viejas que todavía sirven.", en: "Retro computing and old tools that still work."}
-- {es: "Procesos de empresa: entenderlos primero, automatizarlos después.", en: "Business processes: understand them first, automate them later."}

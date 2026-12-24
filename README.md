@@ -32,3 +32,22 @@ image:            # opcional
 - Entrecomilla los textos que lleven `:` o comas.
 - El inicio muestra las primeras cinco imágenes, según `order`.
 - Los intereses están en `_data/interests.yml`.
+
+## Agregar un artículo
+
+Crea `_posts/AAAA-MM-DD-nombre-corto.md`:
+
+```markdown
+---
+title: Título
+title_en: Title
+topic: {es: Tecnología, en: Technology}
+summary: {es: "Una línea.", en: "One line."}
+---
+<div lang="es" markdown="1">
+Texto en español.
+</div>
+<div lang="en" markdown="1">
+English text.
+</div>
+```

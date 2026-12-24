@@ -1,0 +1,1 @@
+<ul class="posts">{% for a in site.posts limit: include.limit %}<li><a href="{{ a.url | relative_url }}">{% include t.html es=a.title en=a.title_en %}</a><p>{% include t.html v=a.summary %}</p><p class="meta">{% include t.html v=a.topic %}</p></li>{% endfor %}</ul>

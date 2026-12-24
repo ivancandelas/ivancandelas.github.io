@@ -7,7 +7,10 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+permalink: /articles/:title/
 defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
   - scope: {path: "", type: projects}
     values: {layout: project}
 exclude: [README.md, Gemfile, Gemfile.lock]

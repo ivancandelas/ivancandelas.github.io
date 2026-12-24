@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<header class="top"><h1>{% include t.html es=page.title en=page.title_en %}</h1><p class="lead">{% include t.html v=page.summary %}</p></header>
+<article><p class="meta">{% include t.html v=page.topic %}, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
+{{ content }}</article>
+<p class="next"><a href="{{ '/articles/' | relative_url }}">{% include t.html es="Todos los artículos" en="All articles" %}</a></p>

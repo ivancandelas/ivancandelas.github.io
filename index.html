@@ -17,3 +17,5 @@ layout: default
 <p id="none" hidden>{% include t.html es="Ningún proyecto coincide." en="No matching projects." %}</p></div></section>
 <section id="interests"><h2>{% include t.html es="Intereses" en="Interests" %}</h2>
 <ul>{% for i in site.data.interests %}<li>{% include t.html v=i %}</li>{% endfor %}</ul></section>
+<section id="articles"><h2>{% include t.html es="Artículos" en="Articles" %}</h2>
+<div>{% include posts.html limit=5 %}{% if site.posts.size > 5 %}<p><a href="{{ '/articles/' | relative_url }}">{% include t.html es="Todos los artículos" en="All articles" %}</a></p>{% endif %}</div></section>
