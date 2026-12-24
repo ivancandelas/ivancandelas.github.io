@@ -6,6 +6,7 @@ layout: default
 <section id="specs"><h2>{% include t.html es="Ficha técnica" en="Specifications" %}</h2>
 <div><table class="spec"><tbody>
 <tr><th>{% include t.html es="Categoría" en="Category" %}</th><td>{% include t.html v=page.category %}</td></tr>
+{% if page.status %}<tr><th>{% include t.html es="Estado" en="Status" %}</th><td>{% include t.html v=page.status %}</td></tr>{% endif %}
 <tr><th>{% include t.html es="Tecnología" en="Technology" %}</th><td>{{ page.stack }}</td></tr>
 {% if page.platform %}<tr><th>{% include t.html es="Plataforma" en="Platform" %}</th><td>{% include t.html v=page.platform %}</td></tr>{% endif %}
 <tr><th>{% include t.html es="Licencia" en="License" %}</th><td>{{ page.license }}</td></tr>

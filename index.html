@@ -12,7 +12,7 @@ layout: default
 <section id="projects"><h2>{% include t.html es="Proyectos" en="Projects" %}</h2><div>
 {% if list.size > 7 %}<p class="find"><label for="q">{% include t.html es="Buscar" en="Search" %}</label><input id="q" type="search" autocomplete="off"></p>{% endif %}
 <table class="list"><thead><tr><th>{% include t.html es="Proyecto" en="Project" %}</th><th>{% include t.html es="Descripción" en="Description" %}</th><th>{% include t.html es="Tecnología" en="Technology" %}</th></tr></thead><tbody>
-{% for p in list %}<tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td>{% include t.html v=p.summary %}</td><td>{{ p.stack }}</td></tr>
+{% for p in list %}<tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.status %} <small>({% include t.html v=p.status %})</small>{% endif %}</td><td>{% include t.html v=p.summary %}</td><td>{{ p.stack }}</td></tr>
 {% endfor %}</tbody></table>
 <p id="none" hidden>{% include t.html es="Ningún proyecto coincide." en="No matching projects." %}</p></div></section>
 <section id="interests"><h2>{% include t.html es="Intereses" en="Interests" %}</h2>

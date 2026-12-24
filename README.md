@@ -19,7 +19,7 @@ stack: Python
 license: MIT
 features:
   - {es: "Qué hace.", en: "What it does."}
-# Opcionales: platform, credit, releases: true, install, install_note
+# Opcionales: status ({es: En desarrollo, en: In progress}), platform, credit, releases: true, install, install_note
 image:            # opcional
   es: /assets/nombre.png
   alt_es: Qué se ve.
