@@ -19,7 +19,8 @@ features:
   - {es: "Guarda cifrados el certificado y las contraseñas.", en: "Stores the signing key and passwords encrypted."}
   - {es: "Prepara el complemento de pago 2.0 al cobrar facturas PPD y calcula parcialidades, saldos e impuestos.", en: "Prepares the payment complement 2.0 when PPD invoices are paid, working out installments, balances and taxes."}
   - {es: "Genera el catálogo de cuentas, la balanza, las pólizas y el auxiliar de cuentas que pide el SAT.", en: "Generates the chart of accounts, trial balance, journal entries and account ledger files required by the SAT."}
-  - {es: "Plan de cuentas completo del SAT, con impuestos y retenciones de IVA e ISR.", en: "Full SAT chart of accounts, with VAT and income tax rates and withholdings."}
+  - {es: "Plan de cuentas completo del SAT, con catálogo de IVA, ISR, IEPS e impuestos locales.", en: "Full SAT chart of accounts, with a catalog of VAT, income, excise and local taxes."}
+  - {es: "Traspasa el IVA a cobrado o pagado con cada pago y da la base por tasa para la declaración.", en: "Moves VAT to collected or paid with each payment and reports the base by rate for the tax return."}
   - {es: "En desarrollo: probado con el ambiente de pruebas de Finkok; siguen los reportes contables.", en: "In progress: tested against the Finkok sandbox; accounting reports come next."}
 install_note: {es: "Clona el repositorio y sigue los pasos del README:", en: "Clone the repository and follow the steps in the README:"}
 install: git clone https://github.com/NXSCore/tryton-l10n-mx
