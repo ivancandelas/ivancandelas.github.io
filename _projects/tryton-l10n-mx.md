@@ -17,7 +17,8 @@ features:
   - {es: "Factura a público en general y a extranjeros, con notas de crédito relacionadas.", en: "Invoices the general public and foreign customers, with linked credit notes."}
   - {es: "PDF con código QR a partir del XML timbrado.", en: "PDF with QR code, built from the stamped XML."}
   - {es: "Guarda cifrados el certificado y las contraseñas.", en: "Stores the signing key and passwords encrypted."}
-  - {es: "En desarrollo: probado con el ambiente de pruebas de Finkok; falta el complemento de pago.", en: "In progress: tested against the Finkok sandbox; the payment complement is still missing."}
+  - {es: "Prepara el complemento de pago 2.0 al cobrar facturas PPD y calcula parcialidades, saldos e impuestos.", en: "Prepares the payment complement 2.0 when PPD invoices are paid, working out installments, balances and taxes."}
+  - {es: "En desarrollo: probado con el ambiente de pruebas de Finkok; sigue la contabilidad electrónica.", en: "In progress: tested against the Finkok sandbox; electronic accounting comes next."}
 install_note: {es: "Clona el repositorio y sigue los pasos del README:", en: "Clone the repository and follow the steps in the README:"}
 install: git clone https://github.com/NXSCore/tryton-l10n-mx
 ---
