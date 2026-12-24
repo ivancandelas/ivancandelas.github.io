@@ -15,6 +15,8 @@ layout: default
 {% if page.releases %}<tr><th>{% include t.html es="Descargas" en="Downloads" %}</th><td><a href="https://github.com/{{ page.repo }}/releases"><span lang="es">Versiones publicadas</span><span lang="en">Releases</span></a></td></tr>{% endif %}
 </tbody></table></div></section>
 {% if page.image %}<figure><img lang="es" src="{{ page.image.es | relative_url }}" alt="{{ page.image.alt_es }}"><img lang="en" src="{{ page.image.en | default: page.image.es | relative_url }}" alt="{{ page.image.alt_en }}"></figure>{% endif %}
+{% if page.gallery %}<section id="gallery"><h2>{% include t.html es="Pantallas" en="Screenshots" %}</h2>
+<div class="gallery">{% for g in page.gallery %}<a href="{{ g.src | relative_url }}"><img loading="lazy" src="{{ g.src | relative_url }}" alt="{{ g.es }}">{% include t.html v=g %}</a>{% endfor %}</div></section>{% endif %}
 <section id="features"><h2>{% include t.html es="Características" en="Features" %}</h2>
 <ul>{% for f in page.features %}<li>{% include t.html v=f %}</li>{% endfor %}</ul></section>
 {% if page.install %}<section id="install"><h2>{% include t.html es="Instalación" en="Installation" %}</h2>
