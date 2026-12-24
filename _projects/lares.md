@@ -10,6 +10,10 @@ stack: Python, Django
 license: AGPL-3.0
 platform: {es: "Proxmox, Debian/Ubuntu o Docker", en: "Proxmox, Debian/Ubuntu or Docker. Interface in Spanish."}
 releases: true
+image:
+  es: /assets/lares.png
+  alt_es: Lista de documentos de lares con sus fechas de vencimiento y datos de ejemplo
+  alt_en: Document list in lares with expiry dates and sample data
 features:
   - {es: "Relaciona bienes, documentos, dinero y personas.", en: "Connects belongings, documents, money and people."}
   - {es: "Avisa por etapas antes de cada vencimiento.", en: "Sends staged reminders before each due date."}

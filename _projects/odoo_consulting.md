@@ -8,6 +8,10 @@ summary:
   en: Hour wallets and meeting minutes for Odoo 18.
 stack: Python, Odoo 18
 license: LGPL-3 (hour_wallet_time_type, AGPL-3)
+image:
+  es: /assets/odoo_consulting.png
+  alt_es: Iconos de los módulos Hour Wallet y Acta de Reunión
+  alt_en: Icons of the Hour Wallet and meeting minutes modules
 features:
   - {es: "Bolsas de horas vendidas a clientes, con saldo, vigencia y alertas.", en: "Hours sold to clients, with balance, expiry and alerts."}
   - {es: "Portal para que el cliente consulte su consumo.", en: "Portal where clients can check their usage."}

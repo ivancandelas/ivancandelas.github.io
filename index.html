@@ -2,18 +2,18 @@
 layout: default
 ---
 {% assign list = site.projects | sort: "order" %}
-<header class="home"><h1>Ivan<br>Candelas</h1></header>
+<header class="home"><h1>Ivan Candelas</h1></header>
 <section id="about"><h2>{% include t.html es="Sobre mí" en="About" %}</h2>
 <div class="lead"><p>{% include t.html es="Desarrollador y consultor ERP. Escribo software para empresas y herramientas para Linux, desde hace más de 20 años." en="Developer and ERP consultant. I have been writing business software and Linux tools for more than 20 years." %}</p>
 <p>{% include t.html es="Contribuidor de la OCA (Odoo Community Association), en la localización mexicana y el cliente web." en="OCA contributor (Odoo Community Association), on the Mexican localization and the web client." %}</p>
 <p>{% include t.html es="Antes de automatizar un paso, pregunto si tiene que existir." en="Before automating a step, I ask whether it needs to exist." %}</p></div></section>
-<section id="pins"><h2>{% include t.html es="Diagrama de conexiones" en="Connection diagram" %}</h2>
-<div class="chip"><div class="pins l">{% for p in list %}{% assign m = forloop.index | modulo: 2 %}{% if m == 1 %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}{% endfor %}<a href="https://github.com/search?q=org%3AOCA+author%3A{{ site.github }}&amp;type=pullrequests">OCA</a></div>
-<div class="body" aria-hidden="true">IC-20</div>
-<div class="pins r">{% for p in list %}{% assign m = forloop.index | modulo: 2 %}{% if m == 0 %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}{% endfor %}<a href="https://github.com/{{ site.github }}">GitHub</a><a href="https://nxscore.mx">Nexus Core</a></div></div></section>
+<section id="shots"><h2>{% include t.html es="Imágenes" en="Images" %}</h2>
+{% assign shots = list | where_exp: "p", "p.image" %}<div class="shots">{% for p in shots limit: 5 %}<a href="{{ p.url | relative_url }}"><img lang="es" src="{{ p.image.es | relative_url }}" alt="{{ p.image.alt_es }}"><img lang="en" src="{{ p.image.en | default: p.image.es | relative_url }}" alt="{{ p.image.alt_en }}"><b>{{ p.title }}</b></a>{% endfor %}</div></section>
 <section id="projects"><h2>{% include t.html es="Proyectos" en="Projects" %}</h2><div>
 {% if list.size > 7 %}<p class="find"><label for="q">{% include t.html es="Buscar" en="Search" %}</label><input id="q" type="search" autocomplete="off"></p>{% endif %}
 <table class="list"><thead><tr><th>{% include t.html es="Proyecto" en="Project" %}</th><th>{% include t.html es="Descripción" en="Description" %}</th><th>{% include t.html es="Tecnología" en="Technology" %}</th></tr></thead><tbody>
 {% for p in list %}<tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a></td><td>{% include t.html v=p.summary %}</td><td>{{ p.stack }}</td></tr>
 {% endfor %}</tbody></table>
 <p id="none" hidden>{% include t.html es="Ningún proyecto coincide." en="No matching projects." %}</p></div></section>
+<section id="interests"><h2>{% include t.html es="Intereses" en="Interests" %}</h2>
+<ul>{% for i in site.data.interests %}<li>{% include t.html v=i %}</li>{% endfor %}</ul></section>

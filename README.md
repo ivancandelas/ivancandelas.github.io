@@ -4,7 +4,7 @@ Sitio personal, hecho con Jekyll. GitHub Pages lo genera al hacer push a `master
 
 ## Agregar un proyecto
 
-Crea `_projects/nombre.md`. El menú, el diagrama, la tabla de inicio y la página del proyecto salen de ese archivo.
+Crea `_projects/nombre.md`. El menú, las imágenes, la tabla de inicio y la página del proyecto salen de ese archivo.
 
 ```yaml
 ---
@@ -19,10 +19,16 @@ stack: Python
 license: MIT
 features:
   - {es: "Qué hace.", en: "What it does."}
-# Opcionales: platform, credit, releases: true, install, install_note, image
+# Opcionales: platform, credit, releases: true, install, install_note
+image:            # opcional
+  es: /assets/nombre.png
+  alt_es: Qué se ve.
+  alt_en: What it shows.
 ---
 ```
 
 - Los proyectos con la misma `category` se agrupan en el menú.
 - El buscador aparece cuando hay más de siete proyectos.
 - Entrecomilla los textos que lleven `:` o comas.
+- El inicio muestra las primeras cinco imágenes, según `order`.
+- Los intereses están en `_data/interests.yml`.

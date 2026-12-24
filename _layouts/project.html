@@ -2,7 +2,7 @@
 layout: default
 ---
 {% assign list = site.projects | sort: "order" %}
-<header class="top"><h1 class="{% if page.title.size > 10 %}long{% endif %}">{{ page.title }}</h1><p class="lead">{% include t.html v=page.summary %}</p></header>
+<header class="top"><h1>{{ page.title }}</h1><p class="lead">{% include t.html v=page.summary %}</p></header>
 <section id="specs"><h2>{% include t.html es="Ficha técnica" en="Specifications" %}</h2>
 <div><table class="spec"><tbody>
 <tr><th>{% include t.html es="Categoría" en="Category" %}</th><td>{% include t.html v=page.category %}</td></tr>

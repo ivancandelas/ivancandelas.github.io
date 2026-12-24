@@ -8,6 +8,10 @@ summary:
   en: Local Markdown reader and editor with PDF export.
 stack: Python, Flask
 license: MIT
+image:
+  es: /assets/markwright.png
+  alt_es: Markwright mostrando un documento de ejemplo con un diagrama y una tabla
+  alt_en: Markwright showing a sample document with a diagram and a table
 features:
   - {es: "Lee Markdown y reStructuredText de una carpeta o de un repositorio git.", en: "Reads Markdown and reStructuredText from a folder or a git repository."}
   - {es: "Editor con vista previa en vivo y recuperación de borradores.", en: "Editor with live preview and draft recovery."}

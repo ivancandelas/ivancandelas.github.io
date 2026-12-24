@@ -10,6 +10,10 @@ stack: C++, Turbo Vision, GDB/MI
 license: GPL-2.0
 platform: {es: "Linux x86_64 (probado en Ubuntu 24.04)", en: "Linux x86_64 (tested on Ubuntu 24.04)"}
 credit: {es: "Versión no oficial de RHIDE 1.5. Autor original: Robert Höhne.", en: "Unofficial fork of RHIDE 1.5. Original author: Robert Höhne."}
+image:
+  es: /assets/rhide.png
+  alt_es: rhide con un archivo de C++ abierto y el menú Run desplegado
+  alt_en: rhide with a C++ file open and the Run menu expanded
 features:
   - {es: "El depurador integrado funciona de nuevo, con el gdb del sistema.", en: "The integrated debugger works again, using the system's gdb."}
   - {es: "UTF-8 en marcos, teclado y archivos.", en: "UTF-8 in frames, keyboard and files."}
