@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary.es | default: site.description | strip_html | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 3h16v26H8z'/%3E%3Cpath d='M3 7h5v3H3zm0 7h5v3H3zm0 7h5v3H3zM24 7h5v3h-5zm0 7h5v3h-5zm0 7h5v3h-5z' fill='%23b3121d'/%3E%3C/svg%3E">
+<script>try{document.documentElement.lang=localStorage.lang||(navigator.language.startsWith('es')?'es':'en')}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head>
+<body>
+{% assign list = site.projects | sort: "order" %}
+<div class="shell">
+<aside>
+<a class="me" href="{{ '/' | relative_url }}">Ivan Candelas</a>
+<nav aria-label="Proyectos / Projects">
+{% assign groups = list | group_by_exp: "p", "p.category.es" %}
+{% for g in groups %}{% assign cat = g.items[0].category %}<h2>{% include t.html v=cat %}</h2>
+{% for p in g.items %}<a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a>
+{% endfor %}{% endfor %}</nav>
+<p class="ext"><a href="https://github.com/{{ site.github }}">GitHub</a><a href="https://github.com/search?q=org%3AOCA+author%3A{{ site.github }}&amp;type=pullrequests">OCA</a><a href="https://nxscore.mx">Nexus Core</a></p>
+<button type="button" data-lang><span lang="es">English</span><span lang="en">Español</span></button>
+</aside>
+<main>{{ content }}</main>
+</div>
+<script src="{{ '/assets/site.js' | relative_url }}"></script>
+</body></html>

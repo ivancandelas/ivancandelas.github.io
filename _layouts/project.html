@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign list = site.projects | sort: "order" %}
+<header class="top"><h1 class="{% if page.title.size > 10 %}long{% endif %}">{{ page.title }}</h1><p class="lead">{% include t.html v=page.summary %}</p></header>
+<section id="specs"><h2>{% include t.html es="Ficha técnica" en="Specifications" %}</h2>
+<div><table class="spec"><tbody>
+<tr><th>{% include t.html es="Categoría" en="Category" %}</th><td>{% include t.html v=page.category %}</td></tr>
+<tr><th>{% include t.html es="Tecnología" en="Technology" %}</th><td>{{ page.stack }}</td></tr>
+{% if page.platform %}<tr><th>{% include t.html es="Plataforma" en="Platform" %}</th><td>{% include t.html v=page.platform %}</td></tr>{% endif %}
+<tr><th>{% include t.html es="Licencia" en="License" %}</th><td>{{ page.license }}</td></tr>
+{% if page.credit %}<tr><th>{% include t.html es="Créditos" en="Credits" %}</th><td>{% include t.html v=page.credit %}</td></tr>{% endif %}
+<tr><th>{% include t.html es="Código" en="Code" %}</th><td><a href="https://github.com/{{ page.repo }}">github.com/{{ page.repo }}</a></td></tr>
+{% if page.releases %}<tr><th>{% include t.html es="Descargas" en="Downloads" %}</th><td><a href="https://github.com/{{ page.repo }}/releases"><span lang="es">Versiones publicadas</span><span lang="en">Releases</span></a></td></tr>{% endif %}
+</tbody></table></div></section>
+{% if page.image %}<figure><img lang="es" src="{{ page.image.es | relative_url }}" alt="{{ page.image.alt_es }}"><img lang="en" src="{{ page.image.en | default: page.image.es | relative_url }}" alt="{{ page.image.alt_en }}"></figure>{% endif %}
+<section id="features"><h2>{% include t.html es="Características" en="Features" %}</h2>
+<ul>{% for f in page.features %}<li>{% include t.html v=f %}</li>{% endfor %}</ul></section>
+{% if page.install %}<section id="install"><h2>{% include t.html es="Instalación" en="Installation" %}</h2>
+<div>{% if page.install_note %}<p>{% include t.html v=page.install_note %}</p>{% endif %}<div class="code"><button type="button" data-copy><span lang="es">Copiar</span><span lang="en">Copy</span></button><pre><code>{{ page.install | strip | escape }}</code></pre></div></div></section>{% endif %}
+{% if content.size > 1 %}<section><h2>{% include t.html es="Notas" en="Notes" %}</h2><div>{{ content }}</div></section>{% endif %}
+{% for p in list %}{% if p.url == page.url %}{% assign n = forloop.index %}{% endif %}{% endfor %}{% assign next = list[n] | default: list[0] %}
+<p class="next"><a href="{{ next.url | relative_url }}"><small>{% include t.html es="Siguiente proyecto" en="Next project" %}</small>{{ next.title }}</a></p>
