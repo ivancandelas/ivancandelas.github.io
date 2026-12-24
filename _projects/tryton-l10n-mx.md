@@ -5,8 +5,8 @@ repo: NXSCore/tryton-l10n-mx
 category: {es: Tryton, en: Tryton}
 status: {es: En desarrollo, en: In progress}
 summary:
-  es: Facturación electrónica de México (CFDI 4.0) para Tryton 8.2.
-  en: Mexican electronic invoicing (CFDI 4.0) for Tryton 8.2.
+  es: Facturación (CFDI 4.0) y contabilidad electrónica de México para Tryton 8.2.
+  en: Mexican electronic invoicing (CFDI 4.0) and electronic accounting for Tryton 8.2.
 stack: Python, Tryton 8.2
 license: GPL-3.0-or-later
 features:
@@ -18,7 +18,8 @@ features:
   - {es: "PDF con código QR a partir del XML timbrado.", en: "PDF with QR code, built from the stamped XML."}
   - {es: "Guarda cifrados el certificado y las contraseñas.", en: "Stores the signing key and passwords encrypted."}
   - {es: "Prepara el complemento de pago 2.0 al cobrar facturas PPD y calcula parcialidades, saldos e impuestos.", en: "Prepares the payment complement 2.0 when PPD invoices are paid, working out installments, balances and taxes."}
-  - {es: "En desarrollo: probado con el ambiente de pruebas de Finkok; sigue la contabilidad electrónica.", en: "In progress: tested against the Finkok sandbox; electronic accounting comes next."}
+  - {es: "Genera el catálogo de cuentas, la balanza, las pólizas y el auxiliar de cuentas que pide el SAT.", en: "Generates the chart of accounts, trial balance, journal entries and account ledger files required by the SAT."}
+  - {es: "En desarrollo: probado con el ambiente de pruebas de Finkok; sigue el plan de cuentas para México.", en: "In progress: tested against the Finkok sandbox; a Mexican chart of accounts comes next."}
 install_note: {es: "Clona el repositorio y sigue los pasos del README:", en: "Clone the repository and follow the steps in the README:"}
 install: git clone https://github.com/NXSCore/tryton-l10n-mx
 ---
