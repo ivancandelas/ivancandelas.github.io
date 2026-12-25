@@ -28,7 +28,7 @@ features:
   - {es: "Guarda cifrados el certificado y las contraseñas.", en: "Stores the signing key and passwords encrypted."}
   - {es: "Prepara el complemento de pago 2.0 al cobrar facturas PPD y calcula parcialidades, saldos e impuestos.", en: "Prepares the payment complement 2.0 when PPD invoices are paid, working out installments, balances and taxes."}
   - {es: "Genera el catálogo de cuentas, la balanza, las pólizas y el auxiliar de cuentas que pide el SAT.", en: "Generates the chart of accounts, trial balance, journal entries and account ledger files required by the SAT."}
-  - {es: "Plan de cuentas completo del SAT, con catálogo de IVA, ISR, IEPS e impuestos locales.", en: "Full SAT chart of accounts, with a catalog of VAT, income, excise and local taxes."}
+  - {es: "Plan de cuentas completo del SAT con numeración uniforme (102.01.000), y catálogo de IVA, ISR, IEPS e impuestos locales.", en: "Full SAT chart of accounts with uniform numbering (102.01.000), and a catalog of VAT, income, excise and local taxes."}
   - {es: "Traspasa el IVA a cobrado o pagado con cada pago y da la base por tasa para la declaración.", en: "Moves VAT to collected or paid with each payment and reports the base by rate for the tax return."}
   - {es: "Los cuatro estados financieros básicos y la balanza, en pantalla, PDF y Excel, con renglones que se pueden personalizar.", en: "The four basic financial statements and the trial balance, on screen, PDF and Excel, with customizable lines."}
   - {es: "Interfaz en español e inglés.", en: "Interface in Spanish and English."}
