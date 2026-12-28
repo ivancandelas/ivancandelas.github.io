@@ -1,0 +1,15 @@
+# Regenera el sitio para que aparezcan los artículos con fecha futura.
+name: Publicar artículos programados
+on:
+  schedule:
+    - cron: "17 13 11,25 1 *" # 07:17 en el centro de México
+  workflow_dispatch:
+permissions:
+  pages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

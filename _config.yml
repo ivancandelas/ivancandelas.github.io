@@ -8,6 +8,7 @@ collections:
     output: true
     permalink: /projects/:name/
 permalink: /articles/:title/
+future: false
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: post}
