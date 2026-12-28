@@ -52,4 +52,4 @@ English text.
 </div>
 ```
 
-Un artículo con fecha futura no aparece hasta que el sitio se regenera ese día o después. Para que salga solo, agrega la fecha al `cron` de `.github/workflows/publish-scheduled.yml`.
+Un artículo con fecha futura no aparece hasta que el sitio se regenera ese día o después. `.github/workflows/publish-scheduled.yml` lo regenera cada lunes por la mañana, así que basta con usar la fecha de un lunes.

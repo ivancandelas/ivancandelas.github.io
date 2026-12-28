@@ -1,15 +1,20 @@
-# Regenera el sitio para que aparezcan los artículos con fecha futura.
+# Regenera el sitio cada lunes para que aparezcan los artículos con fecha futura.
 name: Publicar artículos programados
 on:
   schedule:
-    - cron: "17 13 11,25 1 *" # 07:17 en el centro de México
+    - cron: "17 13 * * 1" # lunes, 07:17 en el centro de México
   workflow_dispatch:
 permissions:
   pages: write
+  actions: write
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
-        env:
-          GH_TOKEN: ${{ github.token }}
+      # GitHub desactiva las tareas programadas tras 60 días sin actividad en el
+      # repositorio; volver a activarla reinicia ese plazo.
+      - if: always()
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/publish-scheduled.yml/enable"
